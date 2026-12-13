@@ -33,7 +33,7 @@
   "immutable": false,
   "prerelease": false,
   "created_at": "2026-12-12T09:05:39Z",
-  "updated_at": "2026-12-12T09:18:53Z",
+  "updated_at": "2026-12-12T16:29:54Z",
   "published_at": "2026-12-12T09:18:53Z",
   "assets": [
     {
@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3276120,
       "digest": "sha256:cbe5254ea01dcf207f80dafa50ebb389087b474f3210fb0450f33930ce589e3c",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-12T09:18:49Z",
       "updated_at": "2026-12-12T09:18:50Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3472160,
       "digest": "sha256:7405788f54c9b26e6f1aa49219845563415e7b5a6f612c60378e8318efdb5ee3",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-12T09:18:49Z",
       "updated_at": "2026-12-12T09:18:50Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4789051,
       "digest": "sha256:4544bcbae508d52bb8daf81ccb87ee0d7d446e750a79de4efc4beac389a6988e",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-12T09:18:50Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3776568,
       "digest": "sha256:ff52f2d0ce033828e011ed4a5f005d3a67a98e6bd96b50148d32fab4b2fa04d5",
-      "download_count": 10,
+      "download_count": 18,
       "created_at": "2026-12-12T09:18:51Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz"
@@ -651,5 +651,5 @@
   ],
   "tarball_url": "https://api.github.com/repos/makeev/alphai-tui/tarball/v0.46.1",
   "zipball_url": "https://api.github.com/repos/makeev/alphai-tui/zipball/v0.46.1",
-  "body": "## Release Notes\n\n- Fixed inflated or missing percentages in Portfolio and Summary when\n  holding both longs and shorts. Total `P&L%` counts both sides at their\n  entry prices. For example, a $10 gain on $10,000 long and $9,000 short\n  now shows +0.05%. Profit and loss amounts are unchanged.\n- Summary calculates `portfolio today` against the combined size of the\n  positions at the reference close. A holding without a reference price\n  stays out of both the day's gain or loss and its percentage.\n\n## Install alphai-tui 0.46.1\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.46.1\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
+  "body": "## Release Notes\n\n- Fixed inflated or missing percentages in Portfolio and Summary when\n  holding both longs and shorts. Total `P&L%` counts both sides at their\n  entry prices. For example, a $10 gain on $10,000 long and $9,000 short\n  now shows +0.05%. Profit and loss amounts are unchanged.\n- Summary calculates `portfolio today` against the combined size of the\n  positions at the reference close. A holding without a reference price\n  stays out of both the day's gain or loss and its percentage.\n\nThanks to [KwalitAI](https://www.kwalitai.com) for reporting the percentage bug.\n\n## Install alphai-tui 0.46.1\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.46.1\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n\n"
 }
