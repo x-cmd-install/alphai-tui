@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3276120,
       "digest": "sha256:cbe5254ea01dcf207f80dafa50ebb389087b474f3210fb0450f33930ce589e3c",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-12T09:18:49Z",
       "updated_at": "2026-12-12T09:18:50Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3472160,
       "digest": "sha256:7405788f54c9b26e6f1aa49219845563415e7b5a6f612c60378e8318efdb5ee3",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-12T09:18:49Z",
       "updated_at": "2026-12-12T09:18:50Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3638848,
       "digest": "sha256:ec3e05cd7bc7e56058dd7c69ac6e427ec4deeeee8b98677e2079c0b5f428c656",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T09:18:50Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4789051,
       "digest": "sha256:4544bcbae508d52bb8daf81ccb87ee0d7d446e750a79de4efc4beac389a6988e",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-12T09:18:50Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3776568,
       "digest": "sha256:ff52f2d0ce033828e011ed4a5f005d3a67a98e6bd96b50148d32fab4b2fa04d5",
-      "download_count": 31,
+      "download_count": 34,
       "created_at": "2026-12-12T09:18:51Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 22573,
       "digest": "sha256:50b2f548d19170ca2d37b32742966c6c69cf621910905b04e593f153e6a8cdaf",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T09:18:51Z",
       "updated_at": "2026-12-12T09:18:51Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/dist-manifest.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 12804407,
       "digest": "sha256:2cfd1b952c63a247fbb01e7f65ee5de12a062ceaf89c57e5d71f30995b5e2119",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-12T09:18:51Z",
       "updated_at": "2026-12-12T09:18:52Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.46.1/source.tar.gz"
