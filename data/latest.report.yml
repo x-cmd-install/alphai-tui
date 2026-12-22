@@ -2,96 +2,96 @@ about:
   description: "Open-source, Bloomberg-style stock dashboard for the terminal: live quotes and candlestick charts next to AI-scored news, SEC Form 4 insider filings and earnings reads from AlphAI. One Rust binary on ratatui."
   license: MIT
   homepage: https://alphai.io
-  head: f281833
+  head: c6695d4
   archived: false
-  latestVersion: "v0.46.1"
-  latestRelease: "v0.46.1"
+  latestVersion: "v0.47.0"
+  latestRelease: "v0.47.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-21T06:34:37Z
+  collectedAt: 2026-12-22T07:23:10Z
 timeline:
   created: 2026-07-10
-  lastCommit: 2026-12-12
-  lastVersion: 2026-12-12
-  lastRelease: 2026-12-12
+  lastCommit: 2026-12-21
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
   lastPrerelease: 
 popularity:
-  star: 115
+  star: 116
   watcher: 2
   fork: 5
-  release: 50
+  release: 52
   contributor: 1
   pullRequest: 0
   issue: 2
 language:
-  Rust: 1990189
+  Rust: 2011478
   Shell: 24294
-  Tape: 13761
+  Tape: 15238
   HTML: 3181
-totalBytes: 2031425
+totalBytes: 2054191
 recent:
   last30d:
-    since: 2026-11-21
-    release: 7
+    since: 2026-11-22
+    release: 9
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 4
+    commit: 9
   last60d:
-    since: 2026-10-22
-    release: 15
+    since: 2026-10-23
+    release: 17
     mergedPR: 0
     openPR: 0
     closedIssue: 1
     openIssue: 0
-    commit: 18
+    commit: 23
   last90d:
-    since: 2026-09-22
-    release: 28
+    since: 2026-09-23
+    release: 29
     mergedPR: 0
     openPR: 0
     closedIssue: 1
     openIssue: 0
-    commit: 37
+    commit: 42
   last180d:
-    since: 2026-06-24
-    release: 50
+    since: 2026-06-25
+    release: 52
     mergedPR: 0
     openPR: 0
     closedIssue: 2
     openIssue: 0
-    commit: 136
+    commit: 141
   last360d:
-    since: 2025-12-26
-    release: 50
+    since: 2025-12-27
+    release: 52
     mergedPR: 0
     openPR: 0
     closedIssue: 2
     openIssue: 0
-    commit: 136
+    commit: 141
   last720d:
-    since: 2024-12-31
-    release: 50
+    since: 2025-01-01
+    release: 52
     mergedPR: 0
     openPR: 0
     closedIssue: 2
     openIssue: 0
-    commit: 136
+    commit: 141
 total:
-  release: 50
+  release: 52
   mergedPR: 0
   openPR: 0
   closedIssue: 2
   openIssue: 0
-  commit: 136
+  commit: 141
 ---
 path: /home/runner/.x-repo/github.com/makeev/alphai-tui
-collectedAt: 2026-12-21T06:34:42Z
+collectedAt: 2026-12-22T07:23:21Z
 loc:
   Rust:
-    code: 45275
-    comments: 1456
-    blanks: 2929
+    code: 45779
+    comments: 1461
+    blanks: 2958
     files: 81
   Json:
     code: 1166
@@ -120,15 +120,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 2288
-    blanks: 370
+    comments: 2356
+    blanks: 421
     files: 5
 total:
-  code: 47119
-  comments: 7978
-  blanks: 3440
+  code: 47623
+  comments: 8063
+  blanks: 3520
   files: 99
 ---
 
 ---
-{"id":479331946,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOTUmYAs4ckgZq","tag_name":"v0.46.1","target_commitish":"f2818331633d412fb7ea28270d0db13aabe02ad2","name":"0.46.1 - 2026-12-12","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-12T09:05:39Z","updated_at":"2026-12-12T16:29:54Z","published_at":"2026-12-12T09:18:53Z","assets":[{"id":869405865,"node_id":"RA_kwDOTUmYAs4z0hSp","name":"alphai-tui-aarch64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3276120,"digest":"sha256:cbe5254ea01dcf207f80dafa50ebb389087b474f3210fb0450f33930ce589e3c","download_count":16,"created_at":"2026-12-12T09:18:49Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405861,"node_id":"RA_kwDOTUmYAs4z0hSl","name":"alphai-tui-aarch64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":106,"digest":"sha256:c79b0fed3ad705d1edca43535f3eb2c8f89255b240a69682d2419aecf54f63e4","download_count":2,"created_at":"2026-12-12T09:18:49Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405863,"node_id":"RA_kwDOTUmYAs4z0hSn","name":"alphai-tui-aarch64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3472160,"digest":"sha256:7405788f54c9b26e6f1aa49219845563415e7b5a6f612c60378e8318efdb5ee3","download_count":8,"created_at":"2026-12-12T09:18:49Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405860,"node_id":"RA_kwDOTUmYAs4z0hSk","name":"alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":111,"digest":"sha256:3481a397bd1dda4dd1e81e23a1217929b01ff5031afcb7508df485cc98d41bd0","download_count":2,"created_at":"2026-12-12T09:18:49Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405868,"node_id":"RA_kwDOTUmYAs4z0hSs","name":"alphai-tui-installer.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":22331,"digest":"sha256:380f22b33a94b374f85505c77249c500a30e230dc9e595b1786b7ced49456866","download_count":3,"created_at":"2026-12-12T09:18:49Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405911,"node_id":"RA_kwDOTUmYAs4z0hTX","name":"alphai-tui-installer.sh","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":54195,"digest":"sha256:c65adad73d37460f0c68f8c4519af572bda3cb9ef0f043b99299ef9beee3ee63","download_count":6,"created_at":"2026-12-12T09:18:50Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405910,"node_id":"RA_kwDOTUmYAs4z0hTW","name":"alphai-tui-x86_64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3638848,"digest":"sha256:ec3e05cd7bc7e56058dd7c69ac6e427ec4deeeee8b98677e2079c0b5f428c656","download_count":3,"created_at":"2026-12-12T09:18:50Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405916,"node_id":"RA_kwDOTUmYAs4z0hTc","name":"alphai-tui-x86_64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:896a66c885d082e88c4757975c9b5bdd23f5407ced4c478545723a850a2cbda9","download_count":2,"created_at":"2026-12-12T09:18:50Z","updated_at":"2026-12-12T09:18:50Z"},{"id":869405924,"node_id":"RA_kwDOTUmYAs4z0hTk","name":"alphai-tui-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":4789051,"digest":"sha256:4544bcbae508d52bb8daf81ccb87ee0d7d446e750a79de4efc4beac389a6988e","download_count":15,"created_at":"2026-12-12T09:18:50Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405928,"node_id":"RA_kwDOTUmYAs4z0hTo","name":"alphai-tui-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:1f1aee8717421a1cb05a8ca552e054e0524484948cef7e355b9d6a41c301461b","download_count":5,"created_at":"2026-12-12T09:18:50Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405950,"node_id":"RA_kwDOTUmYAs4z0hT-","name":"alphai-tui-x86_64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3776568,"digest":"sha256:ff52f2d0ce033828e011ed4a5f005d3a67a98e6bd96b50148d32fab4b2fa04d5","download_count":48,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405953,"node_id":"RA_kwDOTUmYAs4z0hUB","name":"alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:8bf80186d70f92d0fad8c90f72ba836ed8fad4b105ccebd3366c30685f30993a","download_count":4,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405964,"node_id":"RA_kwDOTUmYAs4z0hUM","name":"alphai-tui.rb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-ruby","state":"uploaded","size":2477,"digest":"sha256:32f0de7751398cb3145e5e7f7d553862285fa5777236e3a7844a5d9107c60093","download_count":2,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405965,"node_id":"RA_kwDOTUmYAs4z0hUN","name":"dist-manifest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":22573,"digest":"sha256:50b2f548d19170ca2d37b32742966c6c69cf621910905b04e593f153e6a8cdaf","download_count":3,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:51Z"},{"id":869405985,"node_id":"RA_kwDOTUmYAs4z0hUh","name":"sha256.sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":613,"digest":"sha256:f6b4e633fc6f4960fae958861d7505d678fb634dffe14d742f5f8d7931727898","download_count":3,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:52Z"},{"id":869405988,"node_id":"RA_kwDOTUmYAs4z0hUk","name":"source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":12804407,"digest":"sha256:2cfd1b952c63a247fbb01e7f65ee5de12a062ceaf89c57e5d71f30995b5e2119","download_count":3,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:52Z"},{"id":869405993,"node_id":"RA_kwDOTUmYAs4z0hUp","name":"source.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":81,"digest":"sha256:3353b9273ca83cd26ceea39c753f4765b7a191d00e852c5a0d923dd5bdb87f5b","download_count":2,"created_at":"2026-12-12T09:18:51Z","updated_at":"2026-12-12T09:18:52Z"}],"body":"## Release Notes\n\n- Fixed inflated or missing percentages in Portfolio and Summary when\n  holding both longs and shorts. Total `P&L%` counts both sides at their\n  entry prices. For example, a $10 gain on $10,000 long and $9,000 short\n  now shows +0.05%. Profit and loss amounts are unchanged.\n- Summary calculates `portfolio today` against the combined size of the\n  positions at the reference close. A holding without a reference price\n  stays out of both the day's gain or loss and its percentage.\n\nThanks to [KwalitAI](https://www.kwalitai.com) for reporting the percentage bug.\n\n## Install alphai-tui 0.46.1\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.46.1\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.46.1/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n\n"}
+{"id":491033144,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOTUmYAs4dRJI4","tag_name":"v0.47.0","target_commitish":"488418925e6a16a5ef9dfe0d1e9ecb7620e232e3","name":"0.47.0 - 2026-12-21","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-21T10:20:31Z","updated_at":"2026-12-21T10:27:06Z","published_at":"2026-12-21T10:27:06Z","assets":[{"id":915262921,"node_id":"RA_kwDOTUmYAs42jc3J","name":"alphai-tui-aarch64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3265128,"digest":"sha256:774c428ad9e3969a13d7aa04309ced25786332b3732c710e6e71dd88ba86d71b","download_count":5,"created_at":"2026-12-21T10:27:02Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262922,"node_id":"RA_kwDOTUmYAs42jc3K","name":"alphai-tui-aarch64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":106,"digest":"sha256:1782f84408d823764f74fb98d411d842b26838018f7f9a2bf387c8cef6ddd97f","download_count":2,"created_at":"2026-12-21T10:27:02Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262928,"node_id":"RA_kwDOTUmYAs42jc3Q","name":"alphai-tui-aarch64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3474980,"digest":"sha256:d33ade1518f0126a497982264c278765fe99b7906a06d17222266b4db70801d2","download_count":5,"created_at":"2026-12-21T10:27:02Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262925,"node_id":"RA_kwDOTUmYAs42jc3N","name":"alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":111,"digest":"sha256:f1651322072ea42476c684fee0ab32fc7bfbf5cbe5f701238b6da830b49d6947","download_count":2,"created_at":"2026-12-21T10:27:02Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262927,"node_id":"RA_kwDOTUmYAs42jc3P","name":"alphai-tui-installer.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":22331,"digest":"sha256:b1869939fdb305e9d0504093505a9b1ffd6dd3be93811aab16f7e5c1653f0207","download_count":1,"created_at":"2026-12-21T10:27:02Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262976,"node_id":"RA_kwDOTUmYAs42jc4A","name":"alphai-tui-installer.sh","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":54195,"digest":"sha256:678955da7015fce5b34fc0ac9018a3389c51966501c89578591bc068bffa55f0","download_count":1,"created_at":"2026-12-21T10:27:03Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262977,"node_id":"RA_kwDOTUmYAs42jc4B","name":"alphai-tui-x86_64-apple-darwin.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3628800,"digest":"sha256:8e18fc149d99ea35faf0b93e934569cb9aaba0487e90f3c1f3505ac7ae4ea1bf","download_count":3,"created_at":"2026-12-21T10:27:03Z","updated_at":"2026-12-21T10:27:04Z"},{"id":915262989,"node_id":"RA_kwDOTUmYAs42jc4N","name":"alphai-tui-x86_64-apple-darwin.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:af006c1903f2727d4461ed663d16d42520d34fe13d618c5724b1a255488d84c7","download_count":2,"created_at":"2026-12-21T10:27:03Z","updated_at":"2026-12-21T10:27:03Z"},{"id":915262997,"node_id":"RA_kwDOTUmYAs42jc4V","name":"alphai-tui-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":4799058,"digest":"sha256:b57134e39d5bcb13db5ac3cde00f068ba03138a8463350040f58cb9bef6d5e63","download_count":8,"created_at":"2026-12-21T10:27:03Z","updated_at":"2026-12-21T10:27:04Z"},{"id":915263036,"node_id":"RA_kwDOTUmYAs42jc48","name":"alphai-tui-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105,"digest":"sha256:7c83b199e7ae95f4c345a905d35b3d4d0b36b1c8059eee8a7981ead520596a2a","download_count":2,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:04Z"},{"id":915263037,"node_id":"RA_kwDOTUmYAs42jc49","name":"alphai-tui-x86_64-unknown-linux-gnu.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-xz","state":"uploaded","size":3783948,"digest":"sha256:d9d47a3afe7d23e3c9d8061db00da16ff4fd260742f4501d5ed3537958a0e63c","download_count":11,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:05Z"},{"id":915263045,"node_id":"RA_kwDOTUmYAs42jc5F","name":"alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:c6e6dc99900d01cd1b17199fde6b071915c82dc6c119fdf27118b8c4565e69bf","download_count":2,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:04Z"},{"id":915263089,"node_id":"RA_kwDOTUmYAs42jc5x","name":"alphai-tui.rb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-ruby","state":"uploaded","size":2477,"digest":"sha256:ea6c25a5dbb2c7edbbcfd5669906a64062c1878ee96d89bb7c8e49d3288324df","download_count":1,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:05Z"},{"id":915263085,"node_id":"RA_kwDOTUmYAs42jc5t","name":"dist-manifest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":22769,"digest":"sha256:edefe0d2a9380119d8e75fd3a3ab35a89cc193ea539344648d9d62d0057a19af","download_count":2,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:05Z"},{"id":915263098,"node_id":"RA_kwDOTUmYAs42jc56","name":"sha256.sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":613,"digest":"sha256:756205b65fbed9f7303cf65c73c40d6bfd38aabd2c505893a7a593737bb42737","download_count":4,"created_at":"2026-12-21T10:27:04Z","updated_at":"2026-12-21T10:27:05Z"},{"id":915263112,"node_id":"RA_kwDOTUmYAs42jc6I","name":"source.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":13896993,"digest":"sha256:4a1aca5d4d4c532e38f84e02a3d20427fc83e584435806dde5f992e57621f553","download_count":2,"created_at":"2026-12-21T10:27:05Z","updated_at":"2026-12-21T10:27:06Z"},{"id":915263169,"node_id":"RA_kwDOTUmYAs42jc7B","name":"source.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":81,"digest":"sha256:18023b596abe50c275e879f6a5a0383d6a873cd322acf0ee3d9cf9cb4998f4a0","download_count":1,"created_at":"2026-12-21T10:27:05Z","updated_at":"2026-12-21T10:27:06Z"}],"body":"## Release Notes\n\n- On first launch, Split opens with a chart and your watchlist. You can\n  follow prices without an account. Press `s` whenever you need Settings.\n- To add news, SEC filings and earnings, click **Connect AlphAI** or press\n  `Enter` in Split. The masked prompt saves only your API key. Your saved\n  watchlist and theme stay unchanged. Press `Esc` to cancel.\n- The README now shows the first run without a key and an 11-second tour\n  from a headline to its candle and analysis. Expand the NVDA example for\n  a closer look, or open individual sections for data sources and settings.\n\n## Install alphai-tui 0.47.0\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.47.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"}
