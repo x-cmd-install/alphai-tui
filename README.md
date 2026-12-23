@@ -38,7 +38,7 @@ Total: **47,496** lines of code across **93** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 116 · **Forks**: 5 · **Open issues**: 2 · **Contributors**: 1
+- **Stars**: 117 · **Forks**: 5 · **Open issues**: 2 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **47,496** lines of code across **93** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 9 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-23 | 17 | 0 | 0 | 1 | 0 | 23 |
-| 90d | 2026-09-23 | 29 | 0 | 0 | 1 | 0 | 42 |
-| last180d | 2026-06-25 | 52 | 0 | 0 | 2 | 0 | 141 |
-| 360d | 2025-12-27 | 52 | 0 | 0 | 2 | 0 | 141 |
-| last720d | 2025-01-01 | 52 | 0 | 0 | 2 | 0 | 141 |
+| 30d | 2026-11-23 | 8 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 17 | 0 | 0 | 1 | 0 | 23 |
+| 90d | 2026-09-24 | 29 | 0 | 0 | 1 | 0 | 42 |
+| last180d | 2026-06-26 | 52 | 0 | 0 | 2 | 0 | 141 |
+| 360d | 2025-12-28 | 52 | 0 | 0 | 2 | 0 | 141 |
+| last720d | 2025-01-02 | 52 | 0 | 0 | 2 | 0 | 141 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for alphai-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:32Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:20Z._
