@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3265128,
       "digest": "sha256:774c428ad9e3969a13d7aa04309ced25786332b3732c710e6e71dd88ba86d71b",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-21T10:27:02Z",
       "updated_at": "2026-12-21T10:27:03Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22331,
       "digest": "sha256:b1869939fdb305e9d0504093505a9b1ffd6dd3be93811aab16f7e5c1653f0207",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T10:27:02Z",
       "updated_at": "2026-12-21T10:27:03Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.ps1"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4799058,
       "digest": "sha256:b57134e39d5bcb13db5ac3cde00f068ba03138a8463350040f58cb9bef6d5e63",
-      "download_count": 8,
+      "download_count": 19,
       "created_at": "2026-12-21T10:27:03Z",
       "updated_at": "2026-12-21T10:27:04Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3783948,
       "digest": "sha256:d9d47a3afe7d23e3c9d8061db00da16ff4fd260742f4501d5ed3537958a0e63c",
-      "download_count": 11,
+      "download_count": 18,
       "created_at": "2026-12-21T10:27:04Z",
       "updated_at": "2026-12-21T10:27:05Z",
       "browser_download_url": "https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz"
@@ -651,5 +651,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/makeev/alphai-tui/tarball/v0.47.0",
   "zipball_url": "https://api.github.com/repos/makeev/alphai-tui/zipball/v0.47.0",
-  "body": "## Release Notes\n\n- On first launch, Split opens with a chart and your watchlist. You can\n  follow prices without an account. Press `s` whenever you need Settings.\n- To add news, SEC filings and earnings, click **Connect AlphAI** or press\n  `Enter` in Split. The masked prompt saves only your API key. Your saved\n  watchlist and theme stay unchanged. Press `Esc` to cancel.\n- The README now shows the first run without a key and an 11-second tour\n  from a headline to its candle and analysis. Expand the NVDA example for\n  a closer look, or open individual sections for data sources and settings.\n\n## Install alphai-tui 0.47.0\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.47.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
+  "body": "## Release Notes\n\n- On first launch, Split opens with a chart and your watchlist. You can\n  follow prices without an account. Press `s` whenever you need Settings.\n- To add news, SEC filings and earnings, click **Connect AlphAI** or press\n  `Enter` in Split. The masked prompt saves only your API key. Your saved\n  watchlist and theme stay unchanged. Press `Esc` to cancel.\n- The README now shows the first run without a key and an 11-second tour\n  from a headline to its candle and analysis. Expand the NVDA example for\n  a closer look, or open individual sections for data sources and settings.\n\n## Install alphai-tui 0.47.0\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.sh | sh\n```\n\n### Install prebuilt binaries via powershell script\n\n```sh\npowershell -ExecutionPolicy Bypass -c \"irm https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-installer.ps1 | iex\"\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install makeev/tap/alphai-tui\n```\n\n## Download alphai-tui 0.47.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [alphai-tui-aarch64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-apple-darwin.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-apple-darwin.tar.xz.sha256) |\n| [alphai-tui-x86_64-pc-windows-msvc.zip](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-pc-windows-msvc.zip.sha256) |\n| [alphai-tui-aarch64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [alphai-tui-x86_64-unknown-linux-gnu.tar.xz](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/makeev/alphai-tui/releases/download/v0.47.0/alphai-tui-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/makeev/alphai-tui/releases/491033144/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
