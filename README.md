@@ -48,12 +48,12 @@ Total: **54,249** lines of code across **103** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 7 | 0 | 0 | 0 | 0 | 15 |
-| last60d | 2026-10-28 | 17 | 0 | 0 | 0 | 0 | 28 |
-| 90d | 2026-09-28 | 29 | 0 | 0 | 1 | 0 | 38 |
-| last180d | 2026-06-30 | 53 | 0 | 0 | 2 | 0 | 147 |
-| 360d | 2026-01-01 | 53 | 0 | 0 | 2 | 0 | 147 |
-| last720d | 2025-01-06 | 53 | 0 | 0 | 2 | 0 | 147 |
+| 30d | 2026-11-28 | 7 | 0 | 0 | 0 | 0 | 15 |
+| last60d | 2026-10-29 | 17 | 0 | 0 | 0 | 0 | 28 |
+| 90d | 2026-09-29 | 29 | 0 | 0 | 1 | 0 | 38 |
+| last180d | 2026-07-01 | 53 | 0 | 0 | 2 | 0 | 147 |
+| 360d | 2026-01-02 | 53 | 0 | 0 | 2 | 0 | 147 |
+| last720d | 2025-01-07 | 53 | 0 | 0 | 2 | 0 | 147 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for alphai-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:38Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:48:50Z._
