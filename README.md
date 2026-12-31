@@ -14,15 +14,15 @@ x install alphai-tui
 
 ## Code insight
 
-Total: **55,367** lines of code across **104** files in the top 5 languages.
+Total: **56,156** lines of code across **112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 53,178 | 1,707 | 3,456 | 91 |
-| Json | 1,637 | 0 | 0 | 4 |
-| Sh | 423 | 131 | 57 | 6 |
-| Toml | 47 | 11 | 5 | 2 |
-| Html | 44 | 0 | 5 | 1 |
+| Rust | 53,217 | 1,707 | 3,460 | 92 |
+| Json | 1,646 | 0 | 0 | 5 |
+| JavaScript | 628 | 24 | 58 | 3 |
+| Sh | 491 | 144 | 68 | 9 |
+| Toml | 84 | 15 | 12 | 3 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **55,367** lines of code across **104** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.49.0` (2026-12-28)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 17
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **55,367** lines of code across **104** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 148
+- **Releases**: 54 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 2 · **Open issues**: 0 · **Commits**: 150
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 8 | 0 | 0 | 0 | 0 | 16 |
-| last60d | 2026-10-31 | 18 | 0 | 0 | 0 | 0 | 29 |
-| 90d | 2026-10-01 | 27 | 0 | 0 | 1 | 0 | 39 |
-| last180d | 2026-07-03 | 54 | 0 | 0 | 2 | 0 | 148 |
-| 360d | 2026-01-04 | 54 | 0 | 0 | 2 | 0 | 148 |
-| last720d | 2025-01-09 | 54 | 0 | 0 | 2 | 0 | 148 |
+| 30d | 2026-12-01 | 8 | 0 | 0 | 0 | 0 | 18 |
+| last60d | 2026-11-01 | 18 | 0 | 0 | 0 | 0 | 31 |
+| 90d | 2026-10-02 | 26 | 0 | 0 | 1 | 0 | 41 |
+| last180d | 2026-07-04 | 54 | 0 | 0 | 2 | 0 | 150 |
+| 360d | 2026-01-05 | 54 | 0 | 0 | 2 | 0 | 150 |
+| last720d | 2025-01-10 | 54 | 0 | 0 | 2 | 0 | 150 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for alphai-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:33:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:13Z._
